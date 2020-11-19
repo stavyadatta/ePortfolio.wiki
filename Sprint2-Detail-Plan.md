@@ -26,3 +26,17 @@
 * Create Project
 * Login
 
+# Retrospective on previous sprint
+
+Backend: more tasks per person, set a higher bar
+
+Things to achieve next:
+* Testing
+* Github actions
+* Deployment
+* Implementing Jest 
+* Swaggers for api 
+* Modularity for projects 
+* Image upload
+* File upload
+* Files upload and possibly video
