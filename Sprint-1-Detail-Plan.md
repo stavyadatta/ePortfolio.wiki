@@ -12,12 +12,12 @@ Front-End Team:
 * Design some icons for the portfolio features section of the website homepage
 * Create some mockups/prototypes to showcase to the client (this will show our design approach, and allow the client to give feedback before we start coding) => can identify early problems so we do not waste time during implementation. Pages to prototype:
 
-* * Homepage
-* * Login Page
-* * Sign up Page
-* * Professional Projects Page Template
-* * Expressive Projects Page Template
-* * About Page
+   * Homepage
+   * Login Page
+   * Sign up Page
+   * Professional Projects Page Template
+   * Expressive Projects Page Template
+   * About Page
 
 Back-End Team:
 
