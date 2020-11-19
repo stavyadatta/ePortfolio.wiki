@@ -27,3 +27,7 @@ Back-End Team:
 * Use Postman to test calls to the API
 * Learn about deployment on Firebase (try to deploy something for familiarization and testing purposes)
 
+# Backlog 
+Implement the authentication procedures for login
+
+
