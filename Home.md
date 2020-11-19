@@ -1,4 +1,4 @@
-Welcome to the Everest Repository, Team Fully Stacked's Semester-long project to redefine the way we communicate our projects to the professionals at The University of Melbourne.
+Welcome to the Everest Repository, Team Fully Stacked's Semester-long project to redefine the way we communicate our projects to the professionals. Conceptualised and designed at The University of Melbourne.
 
 # Description
 After a series of back and forth discussions and meetings with our clients we finalised the project requirements and laid it out in a Motivational Model diagram (as seen in Figure 1 above) and confirmed it with the client team. 
