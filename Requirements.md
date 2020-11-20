@@ -1,40 +1,40 @@
 ## User Stories
-As a student,
+1. As a student,
 I want to be able to Create Projects (Name projects, upload documents, add text, images, reflections, and tag project) I have done,
 So I can provide evidence to potential employers.
 
-As a student,
+2. As a student,
 I want to provide evidence for work (Add Text to Projects) I have done,
 So I can show potential employers.
 
-As a student, 
+3. As a student, 
 I want to provide evidence for work (Add Pictures to Projects) I have done, 
 So I can show potential employers.
 
-As a student, 
+4. As a student, 
 I want to reflect on work I have done,
 So I can improve myself and my work.
 
-As an employer,
+5. As an employer,
 I want to be able to find a potential employee,
 So I can see examples of their work.
 
-As a user with projects,
+6. As a user with projects,
 I want to be able to find specific projects easily,
 So I can edit them.
 
-As a user,
+7. As a user,
 I want to structure my projects in an intuitive way,
 So I can organise my portfolio easier.
 
-As a user,
+8. As a user,
 I want to upload files to a project,
 So I can demonstrate the work I have done.
 
-As a user,
+9. As a user,
 I want to personalise my profile,
 So I can express my individuality.
 
-As a user,
+10. As a user,
 I want to create a profile that is secure,
 So I can store my projects.
