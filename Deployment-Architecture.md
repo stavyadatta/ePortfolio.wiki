@@ -1,1 +1,1 @@
-![](https://github.com/stavyadatta/ePortfolio/blob/master/Documentation/DeploymentArchitecture%20.png?raw=true)
+![](https://github.com/stavyadatta/ePortfolio/blob/master/Documentation/DeploymentArchitecture.png)
