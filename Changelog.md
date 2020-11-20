@@ -1,5 +1,5 @@
 ## Sprint 1
-Sprint 1 was primarily focused on [planning architecture](https://github.com/stavyadatta/ePortfolio/blob/master/Documentation/EverestArchitecture.png), learning technology, proof of concepts and [mock ups](<LINK TO MOCK UPS>) of front end designs. No features were added to the production branch, but many prototypes were made, for example:
+Sprint 1 was primarily focused on [planning architecture](https://github.com/stavyadatta/ePortfolio/blob/master/Documentation/EverestArchitecture.png), learning technology, proof of concepts and [mock ups](https://github.com/stavyadatta/ePortfolio/tree/master/Documentation/FrontEnd_Mockups) of front end designs. No features were added to the production branch, but many prototypes were made, for example:
 
 [8847be7](https://github.com/stavyadatta/ePortfolio/pull/7/commits/8847be7f97a525f276212a5fca014d4dc92afd40) [6e16e61](https://github.com/stavyadatta/ePortfolio/pull/4/commits/6e16e619574599ecbee3e44f662bac417f23e111) Firebase CRUD operations
 
