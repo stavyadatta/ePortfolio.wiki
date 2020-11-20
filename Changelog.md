@@ -1,5 +1,9 @@
 ## Sprint 1
-Sprint 1 was primarily focused on [planning architecture](https://github.com/stavyadatta/ePortfolio/blob/master/Documentation/EverestArchitecture.png), learning technology, proof of concepts and [mock ups](<LINK TO MOCK UPS>) of front end designs. No features were added to the production branch, but many were prototyped
+Sprint 1 was primarily focused on [planning architecture](https://github.com/stavyadatta/ePortfolio/blob/master/Documentation/EverestArchitecture.png), learning technology, proof of concepts and [mock ups](<LINK TO MOCK UPS>) of front end designs. No features were added to the production branch, but many prototypes were made, for example:
+
+[8847be7](https://github.com/stavyadatta/ePortfolio/pull/7/commits/8847be7f97a525f276212a5fca014d4dc92afd40) [6e16e61](https://github.com/stavyadatta/ePortfolio/pull/4/commits/6e16e619574599ecbee3e44f662bac417f23e111) Firebase CRUD operations
+
+
 
 ## Sprint 2
 [2b0fb87](https://github.com/stavyadatta/ePortfolio/commit/227b909006de0330c0b02fb703c8909da9701c18)
@@ -10,6 +14,9 @@ User CRUD operations
 
 [8d9f34c](https://github.com/stavyadatta/ePortfolio/commit/8d9f34cb0e2a7c7a878cee2a65e36fdcbf4f3090)
 Projects CRUD operations
+
+[efe3d42](https://github.com/stavyadatta/ePortfolio/pull/4/commits/efe3d425d0f924b9ef6acd1f8de99d0f68c38610)
+CI and CD, along with first deployment
 
 [6d09338](https://github.com/stavyadatta/ePortfolio/commit/6d09338676b2b79501fe7886388c24312ad842f6)
 User Authentication
